@@ -1,4 +1,4 @@
-# DeepLearning_Personal
+# DeepLearning_DaoBaoTran
 Bài làm cá nhân môn Học Sâu
 
 1. Tuần 1 làm quen với Pytorch:
