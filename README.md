@@ -12,3 +12,5 @@ Bài làm cá nhân môn Học Sâu
    * Bài tập 2: Hồi quy logistic và đồ thị tính toán, hoàn thành lúc 19h39 14/10.
 5. Perceptron và Mạng học sâu:
    * Bài tập 3: Perceptron và Mạng học sâu, hoàn thành lúc 17h30 26/10.
+6. MLP và Mạng học sâu:
+   * Bài tập 4: MLP và Mạng học sâu, hoàn thành lúc 21h02 4/11.
