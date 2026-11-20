@@ -8,3 +8,5 @@ Bài làm cá nhân môn Học Sâu
    * Lab02 (nhóm): Qui trình máy học cho dự đoán giá nhà, hoàn thành lúc 20h52 23/9, bài nằm ở repo DeepLearning_Team.
 3. Hồi quy tuyến tính và phân lớp:
    * Bài tập 1: Hồi quy tuyến tính, hoàn thành lúc 21h38 30/9.
+4. Hồi quy logistic và đồ thị tính toán:
+   * Bài tập 2: Hồi quy logistic và đồ thị tính toán, hoàn thành lúc 19h39 14/10.
