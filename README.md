@@ -15,4 +15,4 @@ Bài làm cá nhân môn Học Sâu
 6. MLP và Mạng học sâu:
    * Bài tập 4: MLP và Mạng học sâu, hoàn thành lúc 21h02 4/11.
 7. Chuyển code từ Keras sang PyTorch:
-   * BTL03: Chuyển các notebook ví dụ Keras sang PyTorch, hoàn thành lúc 20h28 29/11. Dữ liệu của bài để trên Google Drive: https://drive.google.com/drive/folders/1TdOWUm0-7Fj0rm8VXhpHIKj81pqh7-dY?usp=sharing
+   * BTL03: Chuyển các notebook ví dụ Keras sang PyTorch, hoàn thành lúc 20h28 29/11.
